@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../src/assets/images.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  a {
+    font-size: 50px;
+    color: white;
+  }
+
+  h1 {
+    font-size: 170px;
+    animation-name: title;
+    animation-iteration-count: infinite;
+    animation-duration: 7s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  @keyframes title {
+    0% {
+
+      color: blue;
+    }
+
+    25% {
+
+      color: brown;
+    }
+
+    50% {
+
+      color: blueviolet;
+
+    }
+
+    75% {
+
+      color: red;
+    }
+
+    100% {
+
+      color: burlywood;
+    }
+
+  }
+}
+.porent{
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.inputMin {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+
+  input {
+    width: 500px;
+    height: 80px;
+    background-color: white;
+    border-radius: 30px;
+    border-color: red;
+    color: red;
+    font-size: 50px;
+    text-align: start;
+    padding: 0 10px;
+  }
+}
+
+.clicmin {
+
+  button {
+    width: 100px;
+    height: 80px;
+    text-align: center;
+    align-items: center;
+    color: brown;
+    background-color: white;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+
+    &:hover {
+      background-color: brown;
+      color: white;
+      cursor: pointer;
+      border: 1px solid brown;
+    }
+  }
+}
+
+.todos {
+  width: 600px;
+  height: 800px;
+  border-radius: 30px;
+  border: 1px solid blue;
+  box-shadow: 0 7px 0 0 red;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  background-color: white;
+  font-size: 40px;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 10px 0;
+}
+.texter{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
